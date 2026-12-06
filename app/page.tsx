@@ -53,6 +53,7 @@ const projects: Project[] = [
 
 const filters = ["All", "Android", "Web"] as const;
 type Filter = (typeof filters)[number];
+const resumeUrl = "/Sumit_Tomar_Portfolio/Sumit-Singh-Tomar-Resume.pdf";
 
 function Arrow() {
   return <span aria-hidden="true">↗</span>;
@@ -76,7 +77,7 @@ export default function Home() {
           <a href="#experience" onClick={closeMenu}>Experience</a>
           <a href="#contact" onClick={closeMenu}>Contact</a>
         </div>
-        <a className="nav-resume" href="/Sumit-Singh-Tomar-Resume.pdf" download>Resume <Arrow /></a>
+        <a className="nav-resume" href={resumeUrl} download>Resume <Arrow /></a>
         <button className="menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close menu" : "Open menu"} aria-expanded={menuOpen}><i></i><i></i></button>
       </nav>
 
@@ -87,7 +88,7 @@ export default function Home() {
           <p className="hero-summary">I&apos;m Sumit Singh Tomar: Android developer and software engineer working across product engineering and production cloud operations.</p>
           <div className="hero-actions">
             <a className="button button-light" href="#work">Explore projects <span>↓</span></a>
-            <a className="button button-outline" href="/Sumit-Singh-Tomar-Resume.pdf" download>Download résumé <Arrow /></a>
+            <a className="button button-outline" href={resumeUrl} download>Download résumé <Arrow /></a>
           </div>
           <div className="hero-contact"><a href="mailto:sumittomar68793@gmail.com">sumittomar68793@gmail.com</a><span>Gwalior, India · IST</span></div>
         </div>
@@ -165,7 +166,7 @@ export default function Home() {
         <div className="contact-email">sumittomar68793@gmail.com</div>
       </section>
 
-      <footer className="shell"><span>© 2026 Sumit Singh Tomar</span><div><a href="mailto:sumittomar68793@gmail.com">Email</a><a href="tel:+917610689999">Phone</a><a href="/Sumit-Singh-Tomar-Resume.pdf" download>Résumé</a></div><a href="#top">Back to top ↑</a></footer>
+      <footer className="shell"><span>© 2026 Sumit Singh Tomar</span><div><a href="mailto:sumittomar68793@gmail.com">Email</a><a href="tel:+917610689999">Phone</a><a href={resumeUrl} download>Résumé</a></div><a href="#top">Back to top ↑</a></footer>
 
       {selectedProject && <div className="modal-backdrop" onClick={() => setSelectedProject(null)}>
         <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onClick={(event) => event.stopPropagation()}>
