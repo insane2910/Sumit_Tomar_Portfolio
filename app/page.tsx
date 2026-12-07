@@ -124,12 +124,12 @@ export default function Home() {
       </section>
 
       <section className="experience shell" id="experience">
-        <div className="experience-title"><p className="section-kicker"><span>02</span> EXPERIENCE</p><p className="experience-note">Building reliable systems at scale</p></div>
+        <div className="experience-title"><p className="section-kicker"><span>02</span> EXPERIENCE</p><p className="experience-note">Production systems · Infrastructure data · Reliability</p></div>
         <article className="experience-card">
           <div className="experience-date">DEC 2025 — PRESENT</div>
-          <div className="experience-role"><h3>Software Engineer</h3><p>LTIMindtree <span>·</span> Microsoft Capacity Operations</p></div>
-          <div className="experience-description"><p>Monitor server and datacenter capacity for Microsoft production environments, tracking resource utilization, alert thresholds, and performance signals.</p><p>Triage capacity alerts and investigate infrastructure anomalies to help prevent service degradation across enterprise operations.</p></div>
-          <span className="experience-mark">LTIMINDTREE</span>
+          <div className="experience-role"><h3>Software Engineer</h3><p>LTIMindtree <span>·</span> Microsoft Capacity Operations</p><div className="experience-tags"><span>Production engineering</span><span>Operational data</span></div></div>
+          <div className="experience-description"><p>Analyze live resource utilization, capacity thresholds, and performance signals across Microsoft production servers and datacenters. Turn operational telemetry into clear capacity and reliability insights.</p><p>Investigate alert patterns and infrastructure anomalies, identify potential service risks, and coordinate timely incident escalation in an enterprise production environment.</p></div>
+          <span className="experience-mark">SYSTEMS · SIGNALS · RELIABILITY</span>
         </article>
         <div className="education-row"><span>EDUCATION</span><p><strong>B.Tech, Mathematics &amp; Computing</strong> · Madhav Institute of Technology and Science, Gwalior</p><p>2021 — 2025 <b>·</b> CGPA 8.92 <b>·</b> Rank 1</p></div>
       </section>
